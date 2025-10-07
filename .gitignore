@@ -1,0 +1,17 @@
+# Compiled files
+*.class
+
+# IntelliJ IDEA
+*.iml
+.idea/
+out/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Misc
+# list.txt
